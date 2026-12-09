@@ -1,6 +1,6 @@
 # Libslm (Life is boring so let's make) Bash Dashboard
 
-![Version](https://img.shields.io/github/package-json/v/libslm/bash-dashboard?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-v0.1.0-orange?style=for-the-badge)
 ![License](https://img.shields.io/github/license/libslm/bash-dashboard?style=for-the-badge)
 
 ## 📚 Index
@@ -296,7 +296,7 @@ These symbols can be customized through the configuration file.
 
 | Variable            | Default    | Description                                   |
 |:--------------------|:----------:|:----------------------------------------------|
-| `UI_SYMBOL_PROCENT` | `▁▂▃▄▅▆▇█` | Characters used for percentage visualization. |
+| `UI_SYMBOL_PERCENT` | `▁▂▃▄▅▆▇█` | Characters used for percentage visualization. |
 
 #### Dropdown
 

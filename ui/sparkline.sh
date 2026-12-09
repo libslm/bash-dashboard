@@ -18,7 +18,7 @@ ui::sparkline() {
     local value_width=8
     local width=$((SPARKLINE_WIDTH - bar_brackets_width - value_width - value_brackets_width))
     local length=${#data[@]}
-    local bars=$UI_SYMBOL_PROCENT
+    local bars=$UI_SYMBOL_PERCENT
 
     ((length == 0)) && length=1
 

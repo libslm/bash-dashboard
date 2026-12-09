@@ -59,7 +59,7 @@ UI_SYMBOL_BOX_LEFT="╴"
 UI_SYMBOL_BOX_RIGHT="╶"
 UI_SYMBOL_BAR_OFF="░"
 UI_SYMBOL_BAR_ON="█"
-UI_SYMBOL_PROCENT="▁▂▃▄▅▆▇█"
+UI_SYMBOL_PERCENT="▁▂▃▄▅▆▇█"
 UI_SYMBOL_DROPDOWN="▼"
 
 # endregion
@@ -106,7 +106,7 @@ NVIDIA_SMI_CACHE_FILE="$TMP_DIR/nvidia.smi.cache"
 # =========================
 # MEMORY GLOBALS
 # =========================
-# region MEMORGLOBALS
+# region MEMORY_GLOBALS
 
 MEMORY_TOTAL_CACHE_TTL=86400
 MEMORY_TOTAL_CACHE_FILE="$TMP_DIR/memory.total.cache"

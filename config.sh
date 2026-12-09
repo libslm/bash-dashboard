@@ -151,11 +151,11 @@ UI_SYMBOL_BAR_ON="█"
 # endregion
 
 # =========================
-# UI SYMBOL PROCENT
+# UI SYMBOL PERCENT
 # =========================
-# region UI_SYMBOL_PROCENT
+# region UI_SYMBOL_PERCENT
 
-UI_SYMBOL_PROCENT="▁▂▃▄▅▆▇█"
+UI_SYMBOL_PERCENT="▁▂▃▄▅▆▇█"
 
 # endregion
 
